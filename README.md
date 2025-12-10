@@ -61,3 +61,6 @@ In the "right-column", add a new div called "description" that describe this dat
 ```
 
 Minor manual tweaks for the description. 
+
+Total number of tokens used: ~740k  
+Total approximate cost: 27 cents
